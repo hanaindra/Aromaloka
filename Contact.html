@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>Contact Us - MyShop</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap CSS (via npm) -->
+  <link
+    href="node_modules/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet" >
+
+  <!-- Font Awesome CSS -->
+    <link rel="stylesheet" href="node_modules/@fortawesome/fontawesome-free/css/all.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">
+        <a class="navbar-brand" href="#">E-Commerce</a>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <form class="d-flex ms-lg-4 my-3 my-lg-0 w-50 w-lg-50">
+          <input class="form-control me-2" type="search" placeholder="Cari produk atau kategori..." aria-label="Search">
+          <button class="btn btn-outline-primary" type="submit">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+        </form>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Categories</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contact Us</a></li>
+                </ul>
+            </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Header / Hero Contact -->
+  <header class="py-4 bg-white border-bottom">
+    <div class="container">
+      <div class="row align-items-center gy-3">
+        <div class="col-md-8">
+          <h1 class="h3 fw-bold mb-2">Hubungi Kami</h1>
+          <p class="text-muted mb-0">
+            Ada pertanyaan tentang pesanan, produk, atau kerja sama? Kirimkan pesanmu, tim kami siap membantu.
+          </p>
+        </div>
+        <div class="col-md-4 text-md-end">
+          <nav aria-label="breadcrumb">
+            <ol class="breadcrumb justify-content-md-end mb-1">
+              <li class="breadcrumb-item"><a href="#">Home</a></li>
+              <li class="breadcrumb-item active" aria-current="page">Contact</li>
+            </ol>
+          </nav>
+          <span class="badge bg-primary-subtle text-primary border border-primary-subtle">
+            <i class="bi bi-headset me-1"></i> Support 7 hari seminggu
+          </span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="py-4">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Form Kontak -->
+        <section class="col-lg-7">
+          <div class="card border-0 shadow-sm">
+            <div class="card-header bg-white">
+              <h2 class="h6 mb-1">Kirim Pesan</h2>
+              <p class="small text-muted mb-0">
+                Isi formulir di bawah ini, kami akan membalas melalui email maksimal 1×24 jam kerja.
+              </p>
+            </div>
+            <div class="card-body">
+              <form>
+                <div class="mb-3">
+                  <label for="name" class="form-label small fw-semibold">Nama Lengkap</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="name"
+                    placeholder="Nama kamu"
+                    required
+                  >
+                </div>
+
+                <div class="mb-3">
+                  <label for="email" class="form-label small fw-semibold">Email</label>
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="email"
+                    placeholder="emailkamu@example.com"
+                    required
+                  >
+                </div>
+
+                <div class="mb-3">
+                  <label for="subject" class="form-label small fw-semibold">Subjek</label>
+                  <select class="form-select" id="subject" required>
+                    <option value="">Pilih subjek</option>
+                    <option value="order">Pertanyaan tentang pesanan</option>
+                    <option value="product">Informasi produk</option>
+                    <option value="payment">Pembayaran &amp; pengembalian dana</option>
+                    <option value="partnership">Kerja sama / partnership</option>
+                    <option value="other">Lainnya</option>
+                  </select>
+                </div>
+
+                <div class="mb-3">
+                  <label for="orderId" class="form-label small fw-semibold">
+                    Nomor Pesanan (opsional)
+                  </label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="orderId"
+                    placeholder="Contoh: ORD-123456"
+                  >
+                  <div class="form-text">
+                    Isi jika pertanyaanmu terkait pesanan tertentu.
+                  </div>
+                </div>
+
+                <div class="mb-3">
+                  <label for="message" class="form-label small fw-semibold">Pesan</label>
+                  <textarea
+                    class="form-control"
+                    id="message"
+                    rows="5"
+                    placeholder="Ceritakan kebutuhan atau kendalamu secara singkat dan jelas..."
+                    required
+                  ></textarea>
+                </div>
+
+                <div class="row align-items-center">
+                  <div class="col-md-7 mb-2 mb-md-0">
+                    <div class="form-check small">
+                      <input class="form-check-input" type="checkbox" value="" id="agree">
+                      <label class="form-check-label" for="agree">
+                        Saya setuju dengan kebijakan privasi MyShop.
+                      </label>
+                    </div>
+                  </div>
+                  <div class="col-md-5 text-md-end">
+                    <button type="submit" class="btn btn-primary">
+                      <i class="bi bi-send me-1"></i> Kirim Pesan
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </section>
+
+        <!-- Info Kontak + Map + FAQ -->
+        <aside class="col-lg-5">
+          <!-- Info Kontak -->
+          <div class="card border-0 shadow-sm mb-3">
+            <div class="card-header bg-white">
+              <h2 class="h6 mb-0">Informasi Kontak</h2>
+            </div>
+            <div class="card-body">
+              <div class="d-flex mb-3">
+                <div class="me-3">
+                  <span class="btn btn-sm btn-primary rounded-circle">
+                    <i class="bi bi-geo-alt"></i>
+                  </span>
+                </div>
+                <div>
+                  <p class="small text-muted mb-1">Alamat Kantor</p>
+                  <p class="mb-0 small">
+                    MyShop HQ<br>
+                    Jl. E-commerce No. 123<br>
+                    Jakarta, Indonesia
+                  </p>
+                </div>
+              </div>
+
+              <div class="d-flex mb-3">
+                <div class="me-3">
+                  <span class="btn btn-sm btn-primary rounded-circle">
+                    <i class="bi bi-envelope"></i>
+                  </span>
+                </div>
+                <div>
+                  <p class="small text-muted mb-1">Email</p>
+                  <p class="mb-0 small">
+                    <a href="mailto:support@myshop.com" class="text-decoration-none">
+                      support@myshop.com
+                    </a><br>
+                    <a href="mailto:partnership@myshop.com" class="text-decoration-none">
+                      partnership@myshop.com
+                    </a>
+                  </p>
+                </div>
+              </div>
+
+              <div class="d-flex mb-3">
+                <div class="me-3">
+                  <span class="btn btn-sm btn-primary rounded-circle">
+                    <i class="bi bi-telephone"></i>
+                  </span>
+                </div>
+                <div>
+                  <p class="small text-muted mb-1">Telepon &amp; WhatsApp</p>
+                  <p class="mb-0 small">
+                    +62 812-3456-7890 (WhatsApp)<br>
+                    (021) 1234-5678 (Call Center)
+                  </p>
+                </div>
+              </div>
+
+              <div class="d-flex">
+                <div class="me-3">
+                  <span class="btn btn-sm btn-primary rounded-circle">
+                    <i class="bi bi-clock"></i>
+                  </span>
+                </div>
+                <div>
+                  <p class="small text-muted mb-1">Jam Operasional</p>
+                  <p class="mb-0 small">
+                    Senin – Jumat: 09.00 – 18.00 WIB<br>
+                    Sabtu: 10.00 – 15.00 WIB<br>
+                    Minggu &amp; hari libur nasional: via email
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Map / Lokasi (dummy) -->
+          <div class="card border-0 shadow-sm mb-3">
+            <div class="card-header bg-white">
+              <h2 class="h6 mb-0">Lokasi Kami</h2>
+            </div>
+            <div class="card-body">
+              <div class="ratio ratio-16x9 rounded overflow-hidden bg-light d-flex align-items-center justify-content-center">
+                <!-- Di produksi, ganti ini dengan iframe Google Maps -->
+                <div class="text-center text-muted small">
+                  <i class="bi bi-geo-alt fs-3 d-block mb-2"></i>
+                  Peta lokasi kantor MyShop<br>
+                  <span class="text-muted">Embed Google Maps di sini</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Singkat -->
+          <div class="card border-0 shadow-sm">
+            <div class="card-header bg-white">
+              <h2 class="h6 mb-0">Pertanyaan Umum</h2>
+            </div>
+            <div class="card-body small">
+              <div class="accordion accordion-flush" id="contactFaq">
+                <div class="accordion-item">
+                  <h2 class="accordion-header" id="faqOne">
+                    <button class="accordion-button collapsed small" type="button" data-bs-toggle="collapse" data-bs-target="#faqOneCollapse" aria-expanded="false" aria-controls="faqOneCollapse">
+                      Berapa lama respon dari tim support?
+                    </button>
+                  </h2>
+                  <div id="faqOneCollapse" class="accordion-collapse collapse" aria-labelledby="faqOne" data-bs-parent="#contactFaq">
+                    <div class="accordion-body">
+                      Rata-rata kami membalas email dan formulir kontak dalam waktu
+                      <strong>maksimal 1×24 jam kerja</strong>. Untuk kasus tertentu bisa lebih cepat.
+                    </div>
+                  </div>
+                </div>
+
+                <div class="accordion-item">
+                  <h2 class="accordion-header" id="faqTwo">
+                    <button class="accordion-button collapsed small" type="button" data-bs-toggle="collapse" data-bs-target="#faqTwoCollapse" aria-expanded="false" aria-controls="faqTwoCollapse">
+                      Apakah saya bisa mengubah atau membatalkan pesanan?
+                    </button>
+                  </h2>
+                  <div id="faqTwoCollapse" class="accordion-collapse collapse" aria-labelledby="faqTwo" data-bs-parent="#contactFaq">
+                    <div class="accordion-body">
+                      Pengubahan atau pembatalan pesanan hanya bisa dilakukan
+                      <strong>sebelum pesanan diproses</strong> oleh seller/gudang.
+                      Sertakan nomor pesanan di pesanmu agar kami bisa membantu lebih cepat.
+                    </div>
+                  </div>
+                </div>
+
+                <div class="accordion-item">
+                  <h2 class="accordion-header" id="faqThree">
+                    <button class="accordion-button collapsed small" type="button" data-bs-toggle="collapse" data-bs-target="#faqThreeCollapse" aria-expanded="false" aria-controls="faqThreeCollapse">
+                      Saya tertarik kerja sama brand / menjadi seller. Hubungi ke mana?
+                    </button>
+                  </h2>
+                  <div id="faqThreeCollapse" class="accordion-collapse collapse" aria-labelledby="faqThree" data-bs-parent="#contactFaq">
+                    <div class="accordion-body">
+                      Untuk kerja sama brand, campaign, atau menjadi seller resmi di MyShop,
+                      silakan kirim detail ke email
+                      <a href="mailto:partnership@myshop.com">partnership@myshop.com</a>
+                      atau pilih subjek <strong>Kerja sama / partnership</strong> di formulir kontak.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+   <!-- Awal Footer -->
+<footer class="bg-dark text-white py-5">
+    <div class="container">
+        <div class="row">
+            <!-- Contact Info -->
+            <div class="col-md-3">
+                <h5 class="fw-bold">CONTACT INFO</h5>
+                <p class="mb-1"><strong>ADDRESS:</strong> 123 Street Name, City, England</p>
+                <p class="mb-1"><strong>PHONE:</strong> (123) 456-7890</p>
+                <p class="mb-1"><strong>EMAIL:</strong> mail@example.com</p>
+                <p class="mb-1"><strong>WORKING DAYS/HOURS:</strong> Mon - Sun / 9:00 AM - 8:00 PM</p>
+                <div class="mt-3">
+                    <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <!-- Customer Service -->
+            <div class="col-md-3">
+                <h5 class="fw-bold">CUSTOMER SERVICE</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-white text-decoration-none">Help & FAQs</a></li>
+                    <li><a href="#" class="text-white text-decoration-none">Order Tracking</a></li>
+                    <li><a href="#" class="text-white text-decoration-none">Shipping & Delivery</a></li>
+                    <li><a href="#" class="text-white text-decoration-none">Orders History</a></li>
+                    <li><a href="#" class="text-white text-decoration-none">Advanced Search</a></li>
+                    <li><a href="#" class="text-white text-decoration-none">My Account</a></li>
+                    <li><a href="#" class="text-white text-decoration-none">Careers</a></li>
+                    <li><a href="#" class="text-white text-decoration-none">About Us</a></li>
+                    <li><a href="#" class="text-white text-decoration-none">Corporate Sales</a></li>
+                    <li><a href="#" class="text-white text-decoration-none">Privacy</a></li>
+                </ul>
+            </div>
+            <!-- Popular Tags -->
+            <div class="col-md-3">
+                <h5 class="fw-bold">POPULAR TAGS</h5>
+                <div class="d-flex flex-wrap">
+                    <a href="#" class="badge bg-secondary text-white me-2 mb-2">Bag</a>
+                    <a href="#" class="badge bg-secondary text-white me-2 mb-2">Black</a>
+                    <a href="#" class="badge bg-secondary text-white me-2 mb-2">Blue</a>
+                    <a href="#" class="badge bg-secondary text-white me-2 mb-2">Clothes</a>
+                    <a href="#" class="badge bg-secondary text-white me-2 mb-2">Fashion</a>
+                    <a href="#" class="badge bg-secondary text-white me-2 mb-2">Hub</a>
+                    <a href="#" class="badge bg-secondary text-white me-2 mb-2">Shirt</a>
+                    <a href="#" class="badge bg-secondary text-white me-2 mb-2">Shoes</a>
+                    <a href="#" class="badge bg-secondary text-white me-2 mb-2">Skirt</a>
+                    <a href="#" class="badge bg-secondary text-white me-2 mb-2">Sports</a>
+                    <a href="#" class="badge bg-secondary text-white me-2 mb-2">Sweater</a>
+                </div>
+            </div>
+            <!-- Subscribe Newsletter -->
+            <div class="col-md-3">
+                <h5 class="fw-bold">SUBSCRIBE NEWSLETTER</h5>
+                <p>Get all the latest information on events, sales and offers. Sign up for newsletter:</p>
+                <form>
+                    <div class="input-group mb-3">
+                        <input type="email" class="form-control" placeholder="Email address" aria-label="Email address">
+                        <button class="btn btn-primary" type="submit">SUBSCRIBE</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+        <hr class="bg-secondary">
+        <div class="d-flex justify-content-between align-items-center">
+            <p class="mb-0">© Porto eCommerce. 2021. All Rights Reserved</p>
+            <div>
+                <i class="fab fa-cc-visa fa-2x text-white me-3"></i>
+                <i class="fab fa-cc-paypal fa-2x text-white me-3"></i>
+                <i class="fab fa-cc-stripe fa-2x text-white me-3"></i>
+                <i class="fas fa-shield-alt fa-2x text-white"></i>
+            </div>
+        </div>
+    </div>
+</footer>
+<!-- Akhir Footer -->
+
+  <!-- Bootstrap JS (via npm) -->
+  <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
